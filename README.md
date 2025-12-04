@@ -101,6 +101,11 @@ sudo apt install albert
 #keyboard
 - <img width="1240" height="869" alt="image" src="https://github.com/user-attachments/assets/971c6d9e-9d59-49ae-8291-8883606c8820" />
 
+#Window Control to Left
+- https://www.youtube.com/watch?v=gMGXJplP3Ac&t=90s
+
+#Enable Touchpad Gesture
+- https://www.youtube.com/watch?v=Iz26n7_8f24
 
 #Theme and Icon
 - Orchis `./install.sh -d ~/.themes`
