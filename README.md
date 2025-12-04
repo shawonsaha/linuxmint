@@ -98,6 +98,10 @@ sudo apt install albert
 - Firefox Multi Account Container
 - Disable Title Bar
 
+#keyboard
+- <img width="1240" height="869" alt="image" src="https://github.com/user-attachments/assets/971c6d9e-9d59-49ae-8291-8883606c8820" />
+
+
 #Theme and Icon
 - Orchis `./install.sh -d ~/.themes`
 - Tela Circle `usr/share/icons` paste the folder
