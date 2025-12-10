@@ -63,6 +63,12 @@
 #Softwares
 - NodeJS - https://dev.to/shawon/install-any-version-of-nodejs-into-your-linux-system-with-4-easy-steps-3c1c
 - NPM - `sudo npm install -g npm@x.xx.xx`
+- Git - `sudo apt-get install git`
+- Soolar - For managing Logitech devices
+```
+sudo add-apt-repository ppa:solaar-unifying/stable
+sudo apt update
+```
 - Brave Browser - https://brave.com/linux/
 - CopyQ - `sudo apt install copyq`
 - Vscodium - https://github.com/VSCodium/vscodium/releases
